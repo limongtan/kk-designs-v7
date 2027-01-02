@@ -10,6 +10,7 @@ ul{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:8px 28px
 .go{margin-top:12px}a{color:inherit;font-weight:700;text-underline-offset:5px;display:inline-flex;align-items:center;min-height:44px}:focus-visible{outline:3px solid var(--wood);outline-offset:3px}
 .end{border-top:1.5px solid rgba(4,55,91,.3);padding-top:24px}.end b{font-size:22px}.end p+p{margin-top:10px;font-size:15px}
 @media(max-width:820px){ul{grid-template-columns:1fr}.big{font-size:44px}h2{font-size:22px}}
+a.still{display:block;text-underline-offset:0}.still img{display:block;width:100%;height:auto;aspect-ratio:16/9;border:2px solid var(--navy);border-radius:16px 12px 15px 11px;background:#e7f3f8}
 </style></head><body><main><div class="top"><h1>version 7｜A 和 C 合在一起，两个版本</h1><p>往下滑，影片会自己播</p></div>
 <section id="v1" style="--c:var(--sky)"><header><b class="big">1</b><div><h2>光在你手上</h2><p>灯拿在你手里，线跟着你往下滑。</p></div></header>
 <video src="clips/1.mp4" poster="clips/1.jpg" width="1280" height="720" muted loop playsinline preload="metadata" aria-label="版本 1「光在你手上」的示范影片，没有声音"></video>
@@ -17,6 +18,8 @@ ul{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:8px 28px
 <section id="v2" style="--c:var(--wood)"><header><b class="big">2</b><div><h2>线会点灯</h2><p>线走到哪里，哪一段的灯就亮起来。</p></div></header>
 <video src="clips/2.mp4" poster="clips/2.jpg" width="1280" height="720" muted loop playsinline preload="metadata" aria-label="版本 2「线会点灯」的示范影片，没有声音"></video>
 <ul><li>每一段一开始是暗的，线一到就亮，之后一直亮着。</li><li>暖黄色的光在线头上，鼠标可以把它拉过来，停手就回去。</li><li>小图案比较少，先画出来，再被光填上颜色；最后亮一下。</li></ul><p class="go"><a href="2/index.html">想自己动鼠标试：打开版本 2</a></p></section>
+<section id="lumio"><header><div><h2>另外：你在 Lumio Island 的岛</h2><p>这一页不用选，给你看看。</p></div></header>
+<a class="still" href="lumio/index.html"><img src="lumio/img/island.jpg" width="1600" height="900" loading="lazy" alt="从空中看那把聲音島"></a><p class="go"><a href="lumio/index.html">打开看看</a></p></section>
 <div class="end"><p><b>告诉我们 1 或 2 就可以。</b></p><p>影片没有声音。页面文案、课程价钱和示范配音都是暂时的，还没有定。</p></div></main>
 <script>(function(){var vs=[].slice.call(document.querySelectorAll('video'));function c(v){v.controls=true}
 if(matchMedia('(prefers-reduced-motion: reduce)').matches||!window.IntersectionObserver){vs.forEach(c);return}

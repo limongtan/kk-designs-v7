@@ -1,0 +1,73 @@
+<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>KK，这是你在 Lumio Island 的岛</title><style>
+:root{--navy:#04375b;--cream:#fbf5ea;--wood:#7a5232;--coral:#e2533a;--w:min(1180px,100vw - 120px,(100svh - 240px)*16/9)}
+*{box-sizing:border-box;margin:0;padding:0}body{background:var(--cream);color:var(--navy);font:17px/1.6 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+main{width:max(var(--w),min(640px,100vw - 120px));margin:auto;padding:22px 0 64px}
+h1{font-size:clamp(22px,2.4vw,30px);line-height:1.3;font-weight:900}h2{font-size:26px;font-weight:900;line-height:1.25}
+#top>p{font-weight:700;color:var(--wood);margin-bottom:10px}
+video,img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border:2px solid var(--navy);border-radius:16px 12px 15px 11px;background:#e7f3f8}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 26px;margin-top:12px;background:var(--navy);color:var(--cream);font-weight:900;text-decoration:none;border:2px solid var(--navy);border-radius:13px 10px 12px 9px}
+.tap{font-size:14px;margin-top:6px}
+a:focus-visible,video:focus-visible{outline:3px solid var(--wood);outline-offset:3px}
+section{padding:30px 0 40px}section+section{border-top:1.5px solid rgba(4,55,91,.3)}#top{padding-top:0}
+figcaption{margin-top:12px}figcaption p{margin-top:4px}
+.two{display:grid;grid-template-columns:2fr 1fr;gap:22px;align-items:start}
+.side{display:grid;grid-template-columns:1fr 2fr;gap:22px;align-items:center}.side figcaption{order:-1;margin:0}.side figure{display:contents}
+h3{font-size:19px;font-weight:900;margin-top:8px}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:14px}
+.end{padding-bottom:0}.end p{font-size:19px;font-weight:700}.end p+p{margin-top:6px}.end .back{display:flex;width:max-content;align-items:center;min-height:44px;margin-top:10px;color:inherit;font-weight:700;text-underline-offset:5px}
+/* the boardwalk as a radio dial */
+.dial{position:fixed;z-index:2;left:14px;top:24px;bottom:24px;width:30px;pointer-events:none;background:repeating-linear-gradient(to bottom,rgba(4,55,91,.55) 0 1.5px,transparent 1.5px 11px) left/12px 100% no-repeat}
+.dial i{position:absolute;left:0;top:calc(var(--p)*100%);width:24px;height:2.5px;margin-top:-1px;background:var(--navy)}
+.dial b{position:absolute;left:0;top:calc(var(--n,0)*100%);width:30px;height:4px;margin-top:-2px;background:var(--coral);border-radius:2px;transition:top .6s cubic-bezier(.3,1.25,.5,1),left .6s cubic-bezier(.3,1.25,.5,1)}
+@media(max-width:700px){
+main{width:calc(100vw - 32px);padding-top:16px}
+.dial{position:sticky;top:0;left:auto;bottom:auto;width:auto;height:34px;margin:0 0 12px;background:var(--cream);border-bottom:1.5px solid rgba(4,55,91,.3)}
+.dial u{position:absolute;left:16px;right:16px;top:0;bottom:0;background:repeating-linear-gradient(to right,rgba(4,55,91,.55) 0 1.5px,transparent 1.5px 9px) bottom/100% 11px no-repeat}
+.dial i{left:calc(var(--p)*100%);top:auto;bottom:0;width:2.5px;height:22px;margin:0 0 0 -1px}
+.dial b{left:calc(var(--n,0)*100%);top:3px;width:4px;height:29px;margin:0 0 0 -2px}
+h2{font-size:22px}
+.two,.side{grid-template-columns:1fr;gap:18px}.side figure{display:block}.side figcaption{order:0;margin-top:12px}
+.three{grid-template-columns:1fr}
+}
+ .dial u{text-decoration:none}@media(min-width:701px){.dial u{position:absolute;inset:0}}
+@media(prefers-reduced-motion:reduce){.dial b{transition:none}}
+</style></head><body>
+<div class="dial" aria-hidden="true"><u><i style="--p:0"></i><i style="--p:.2"></i><i style="--p:.4"></i><i style="--p:.6"></i><i style="--p:.8"></i><i style="--p:1"></i><b></b></u></div>
+<main>
+<section id="top">
+<h1>KK，这是你在 Lumio Island 的岛</h1><p>那把聲音島。可以走路，也可以进屋。</p>
+<video src="clips/lumio.mp4" poster="clips/lumio.jpg" width="1280" height="720" muted loop playsinline controls preload="metadata" aria-label="那把聲音島的影片：从海上飞到岛上，走过木栈道、露天舞台和树洞茶室，没有声音"></video>
+<a class="btn" href="https://insights.aurelion-earth.com/lumio/?lang=zh&amp;intro=0&amp;morning=1&amp;island=kk" target="_blank" rel="noopener">走进岛上看</a>
+<p class="tap">游戏打开后依次点：「馬上探索」→ 左上角 ☰ →「去別的島」→「那把聲音島」。</p>
+</section>
+<section class="stop two">
+<figure><img src="img/tower.jpg" width="1600" height="900" alt="岛中间的蓝色电台塔，塔下的小屋挂着「直播中」"><figcaption><h2>电台塔</h2><p>岛中间最高的塔，走进去是录音室。</p></figcaption></figure>
+<figure><img src="img/studio.jpg" width="1600" height="900" alt="录音室里面：今日节目板和亮着「直播中」的主控室门" loading="lazy"></figure>
+</section>
+<section class="stop">
+<figure><img src="img/stage.jpg" width="1600" height="900" alt="露天舞台和一圈圈座位，背板写着「還活著，就是奇蹟」" loading="lazy"><figcaption><h2>露天舞台</h2><p>背板写着「還活著，就是奇蹟」。</p></figcaption></figure>
+</section>
+<section class="stop side">
+<figure><img src="img/tea.jpg" width="1600" height="900" alt="树洞茶室里面：挂灯、坐垫和写着今日温柔提问的牌子" loading="lazy"><figcaption><h2>树洞茶室</h2><p>大树里面有一间茶室，每天问你一个温柔的问题。</p></figcaption></figure>
+</section>
+<section class="stop">
+<h2>还可以进去</h2>
+<div class="three">
+<figure><img src="img/office.jpg" width="1600" height="900" alt="毛啦啦办公室里面：沙发、懒人椅和墙上的海报" loading="lazy"><figcaption><h3>毛啦啦办公室</h3></figcaption></figure>
+<figure><img src="img/shop.jpg" width="1600" height="900" alt="声音小铺里面：一整墙茶罐和明信片架" loading="lazy"><figcaption><h3>声音小铺</h3></figcaption></figure>
+<figure><img src="img/lighthouse.jpg" width="1600" height="900" alt="海边的白色灯塔" loading="lazy"><figcaption><h3>灯塔</h3></figcaption></figure>
+</div>
+</section>
+<section class="stop end">
+<p>这座岛现在是藏起来的，只有用这条链接才看得到。</p><p>你点头之前，不会对所有人开放。</p><p>哪里想改，直接告诉我们。</p>
+<a class="btn" href="https://insights.aurelion-earth.com/lumio/?lang=zh&amp;intro=0&amp;morning=1&amp;island=kk" target="_blank" rel="noopener">走进岛上看</a>
+<a class="back" href="../index.html">回到网站版本 1 和 2</a>
+</section>
+</main>
+<script>(function(){var d=document.querySelector('.dial'),s=[].slice.call(document.querySelectorAll('main>section')),t=0;
+function at(){t=0;var y=innerHeight*.5,i=0;s.forEach(function(e,k){if(e.getBoundingClientRect().top<=y)i=k});if(scrollY+innerHeight>=document.documentElement.scrollHeight-4)i=s.length-1;d.style.setProperty('--n',i/(s.length-1))}
+addEventListener('scroll',function(){t=t||requestAnimationFrame(at)},{passive:true});addEventListener('resize',at);at();
+var v=document.querySelector('video');if(matchMedia('(prefers-reduced-motion: reduce)').matches||!window.IntersectionObserver)return;
+v.muted=true;v.controls=false;new IntersectionObserver(function(es){var e=es[es.length-1];if(e.isIntersecting){var p=v.play();if(p)p.catch(function(){v.controls=true})}else v.pause()},{threshold:.35}).observe(v);
+v.addEventListener('error',function(){v.controls=true})})()</script>
+</body></html>
